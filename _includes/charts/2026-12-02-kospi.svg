@@ -1,0 +1,35 @@
+<figure class="chart">
+<figcaption>코스피 최근 흐름 (마감 기준)</figcaption>
+<svg viewBox="0 0 400 220" width="100%" role="img" aria-label="11/04부터 12/01까지 20일, 마지막 값 5,284.58" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="8" y1="180.0" x2="336" y2="180.0" stroke="var(--line)" stroke-width="1"/>
+<text x="344" y="185.0" font-size="13" fill="var(--muted)">4,579</text>
+<line x1="8" y1="100.0" x2="336" y2="100.0" stroke="var(--line)" stroke-width="1"/>
+<text x="344" y="105.0" font-size="13" fill="var(--muted)">5,191</text>
+<line x1="8" y1="20.0" x2="336" y2="20.0" stroke="var(--line)" stroke-width="1"/>
+<text x="344" y="25.0" font-size="13" fill="var(--muted)">5,802</text>
+<path d="M8.0,35.5 L25.3,74.7 L42.5,117.1 L59.8,122.5 L77.1,93.7 L94.3,75.8 L111.6,80.1 L128.8,86.9 L146.1,111.8 L163.4,129.1 L180.6,116.1 L197.9,106.9 L215.2,142.0 L232.4,163.1 L249.7,124.2 L266.9,164.5 L284.2,162.7 L301.5,136.0 L318.7,96.0 L336.0,87.7" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"/>
+<g><title>11/04 5,683.80</title><circle cx="8.0" cy="35.5" r="10" fill="transparent"/></g>
+<g><title>11/05 5,383.80</title><circle cx="25.3" cy="74.7" r="10" fill="transparent"/></g>
+<g><title>11/06 5,059.69</title><circle cx="42.5" cy="117.1" r="10" fill="transparent"/></g>
+<g><title>11/09 5,018.85</title><circle cx="59.8" cy="122.5" r="10" fill="transparent"/></g>
+<g><title>11/10 5,239.13</title><circle cx="77.1" cy="93.7" r="10" fill="transparent"/></g>
+<g><title>11/11 5,375.36</title><circle cx="94.3" cy="75.8" r="10" fill="transparent"/></g>
+<g><title>11/12 5,342.73</title><circle cx="111.6" cy="80.1" r="10" fill="transparent"/></g>
+<g><title>11/13 5,290.53</title><circle cx="128.8" cy="86.9" r="10" fill="transparent"/></g>
+<g><title>11/16 5,100.50</title><circle cx="146.1" cy="111.8" r="10" fill="transparent"/></g>
+<g><title>11/17 4,968.48</title><circle cx="163.4" cy="129.1" r="10" fill="transparent"/></g>
+<g><title>11/18 5,067.44</title><circle cx="180.6" cy="116.1" r="10" fill="transparent"/></g>
+<g><title>11/19 5,137.89</title><circle cx="197.9" cy="106.9" r="10" fill="transparent"/></g>
+<g><title>11/20 4,869.96</title><circle cx="215.2" cy="142.0" r="10" fill="transparent"/></g>
+<g><title>11/23 4,708.54</title><circle cx="232.4" cy="163.1" r="10" fill="transparent"/></g>
+<g><title>11/24 5,006.03</title><circle cx="249.7" cy="124.2" r="10" fill="transparent"/></g>
+<g><title>11/25 4,697.51</title><circle cx="266.9" cy="164.5" r="10" fill="transparent"/></g>
+<g><title>11/26 4,711.21</title><circle cx="284.2" cy="162.7" r="10" fill="transparent"/></g>
+<g><title>11/27 4,915.68</title><circle cx="301.5" cy="136.0" r="10" fill="transparent"/></g>
+<g><title>11/30 5,221.17</title><circle cx="318.7" cy="96.0" r="10" fill="transparent"/></g>
+<g><title>12/01 5,284.58</title><circle cx="336.0" cy="87.7" r="10" fill="transparent"/></g>
+<circle cx="336.0" cy="87.7" r="5" fill="var(--accent)"/>
+<text x="8" y="210" font-size="13" fill="var(--muted)">11/04</text>
+<text x="336" y="210" font-size="13" text-anchor="end" fill="var(--muted)">12/01</text>
+</svg>
+</figure>
