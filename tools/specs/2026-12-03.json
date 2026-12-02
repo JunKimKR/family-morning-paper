@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-03",
+  "charts": [
+    {"name": "moves", "type": "bars", "title": "어제 얼마나 올랐나·내렸나 (전날 대비, %)", "unit": "%",
+     "items": [
+       {"label": "SK하이닉스", "value": 2.46},
+       {"label": "코스피", "value": 1.22},
+       {"label": "삼성전자", "value": 1.19},
+       {"label": "WTI 기름값", "value": 0.7},
+       {"label": "미국 다우", "value": 0.63},
+       {"label": "미국 S&P 500", "value": -0.04},
+       {"label": "미국 나스닥", "value": -0.45},
+       {"label": "엔비디아(약)", "value": -3.3}
+     ]},
+    {"name": "flows", "type": "bars", "title": "누가 사고 누가 팔았나 (코스피, 억 원)", "unit": "억 원",
+     "items": [
+       {"label": "외국인", "value": 9540},
+       {"label": "개인", "value": -8448},
+       {"label": "기관", "value": -9951}
+     ]},
+    {"name": "fund", "type": "bars", "title": "미래대응기금 지출사업, 얼마나 줄었나 (조 원)", "unit": "조 원",
+     "items": [
+       {"label": "정부가 낸 안", "value": 45.4},
+       {"label": "국회 통과", "value": 39.0}
+     ]},
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20}
+  ]
+}

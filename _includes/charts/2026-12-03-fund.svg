@@ -1,0 +1,18 @@
+<figure class="chart">
+<figcaption>미래대응기금 지출사업, 얼마나 줄었나 (조 원)</figcaption>
+<svg viewBox="0 0 400 94" width="100%" role="img" aria-label="정부가 낸 안 +45.40 조 원, 국회 통과 +39 조 원" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="246.0" y1="2" x2="246.0" y2="90" stroke="var(--muted)" stroke-width="1.5"/>
+<g><title>정부가 낸 안 +45.40 조 원</title>
+<rect x="0" y="6" width="400" height="40" fill="transparent"/>
+<text x="0" y="32.0" font-size="15" font-weight="600" fill="var(--ink)">정부가 낸 안</text>
+<rect x="246.0" y="16.0" width="80.0" height="20" rx="4" fill="var(--up)"/>
+<text x="334.0" y="32.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+45.40 조 원</text>
+</g>
+<g><title>국회 통과 +39 조 원</title>
+<rect x="0" y="46" width="400" height="40" fill="transparent"/>
+<text x="0" y="72.0" font-size="15" font-weight="600" fill="var(--ink)">국회 통과</text>
+<rect x="246.0" y="56.0" width="68.7" height="20" rx="4" fill="var(--up)"/>
+<text x="322.7" y="72.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+39 조 원</text>
+</g>
+</svg>
+</figure>
