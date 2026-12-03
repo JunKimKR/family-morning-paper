@@ -1,0 +1,24 @@
+<figure class="chart">
+<figcaption>10월 28일 최고점보다 아직 얼마나 낮나 (%)</figcaption>
+<svg viewBox="0 0 400 134" width="100%" role="img" aria-label="코스피 -8.22%, SK하이닉스 -10.09%, 삼성전자 -16.94%" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="246.0" y1="2" x2="246.0" y2="130" stroke="var(--muted)" stroke-width="1.5"/>
+<g><title>코스피 -8.22%</title>
+<rect x="0" y="6" width="400" height="40" fill="transparent"/>
+<text x="0" y="32.0" font-size="15" font-weight="600" fill="var(--ink)">코스피</text>
+<rect x="207.2" y="16.0" width="38.8" height="20" rx="4" fill="var(--down)"/>
+<text x="199.2" y="32.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-8.22%</text>
+</g>
+<g><title>SK하이닉스 -10.09%</title>
+<rect x="0" y="46" width="400" height="40" fill="transparent"/>
+<text x="0" y="72.0" font-size="15" font-weight="600" fill="var(--ink)">SK하이닉스</text>
+<rect x="198.3" y="56.0" width="47.7" height="20" rx="4" fill="var(--down)"/>
+<text x="190.3" y="72.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-10.09%</text>
+</g>
+<g><title>삼성전자 -16.94%</title>
+<rect x="0" y="86" width="400" height="40" fill="transparent"/>
+<text x="0" y="112.0" font-size="15" font-weight="600" fill="var(--ink)">삼성전자</text>
+<rect x="166.0" y="96.0" width="80.0" height="20" rx="4" fill="var(--down)"/>
+<text x="158.0" y="112.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-16.94%</text>
+</g>
+</svg>
+</figure>
