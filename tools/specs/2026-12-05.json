@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-05",
+  "charts": [
+    {"name": "moves", "type": "bars", "title": "금요일 얼마나 올랐나·내렸나 (전날 대비, %)", "unit": "%",
+     "items": [
+       {"label": "미국 다우", "value": -0.77},
+       {"label": "미국 S&P 500", "value": -1.47},
+       {"label": "미국 나스닥", "value": -2.37},
+       {"label": "코스피", "value": -5.01},
+       {"label": "코스닥", "value": -5.92},
+       {"label": "삼성전자", "value": -6.07},
+       {"label": "SK하이닉스(약)", "value": -6.28}
+     ]},
+    {"name": "week", "type": "journey", "title": "코스피의 한 주: 닷새 오르고 마지막 날 5% 급락",
+     "points": [
+       {"label": "27(금)", "value": 4915.68},
+       {"label": "30(월)", "value": 5221.17},
+       {"label": "1(화)", "value": 5284.58},
+       {"label": "2(수)", "value": 5348.86},
+       {"label": "3(목)", "value": 5518.27},
+       {"label": "4(금)", "value": 5241.55}
+     ]},
+    {"name": "flows", "type": "bars", "title": "누가 사고 누가 팔았나 (코스피, 억 원)", "unit": "억 원",
+     "items": [
+       {"label": "기관", "value": 4633},
+       {"label": "개인", "value": -4442},
+       {"label": "외국인", "value": -9579}
+     ]},
+    {"name": "weekly", "type": "bars", "title": "이번 주 성적표 (지난주 금요일 대비, %)", "unit": "%",
+     "items": [
+       {"label": "SK하이닉스(약)", "value": 12.88},
+       {"label": "코스피", "value": 6.63},
+       {"label": "삼성전자", "value": 5.42},
+       {"label": "미국 나스닥", "value": 0.24},
+       {"label": "미국 S&P 500", "value": -0.01},
+       {"label": "미국 다우", "value": -0.03}
+     ]},
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20}
+  ]
+}
