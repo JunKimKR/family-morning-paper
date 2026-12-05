@@ -1,0 +1,36 @@
+<figure class="chart">
+<figcaption>이번 주 외국인 순매수 (코스피, 날짜별, 억 원)</figcaption>
+<svg viewBox="0 0 400 214" width="100%" role="img" aria-label="30일(월) +28,791 억 원, 1일(화) +9,250 억 원, 2일(수) +9,540 억 원, 3일(목) +7,470 억 원, 4일(금) −9,579 억 원" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="246.0" y1="2" x2="246.0" y2="210" stroke="var(--muted)" stroke-width="1.5"/>
+<g><title>30일(월) +28,791 억 원</title>
+<rect x="0" y="6" width="400" height="40" fill="transparent"/>
+<text x="0" y="32.0" font-size="15" font-weight="600" fill="var(--ink)">30일(월)</text>
+<rect x="246.0" y="16.0" width="80.0" height="20" rx="4" fill="var(--up)"/>
+<text x="334.0" y="32.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+28,791 억 원</text>
+</g>
+<g><title>1일(화) +9,250 억 원</title>
+<rect x="0" y="46" width="400" height="40" fill="transparent"/>
+<text x="0" y="72.0" font-size="15" font-weight="600" fill="var(--ink)">1일(화)</text>
+<rect x="246.0" y="56.0" width="25.7" height="20" rx="4" fill="var(--up)"/>
+<text x="279.7" y="72.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+9,250 억 원</text>
+</g>
+<g><title>2일(수) +9,540 억 원</title>
+<rect x="0" y="86" width="400" height="40" fill="transparent"/>
+<text x="0" y="112.0" font-size="15" font-weight="600" fill="var(--ink)">2일(수)</text>
+<rect x="246.0" y="96.0" width="26.5" height="20" rx="4" fill="var(--up)"/>
+<text x="280.5" y="112.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+9,540 억 원</text>
+</g>
+<g><title>3일(목) +7,470 억 원</title>
+<rect x="0" y="126" width="400" height="40" fill="transparent"/>
+<text x="0" y="152.0" font-size="15" font-weight="600" fill="var(--ink)">3일(목)</text>
+<rect x="246.0" y="136.0" width="20.8" height="20" rx="4" fill="var(--up)"/>
+<text x="274.8" y="152.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+7,470 억 원</text>
+</g>
+<g><title>4일(금) −9,579 억 원</title>
+<rect x="0" y="166" width="400" height="40" fill="transparent"/>
+<text x="0" y="192.0" font-size="15" font-weight="600" fill="var(--ink)">4일(금)</text>
+<rect x="219.4" y="176.0" width="26.6" height="20" rx="4" fill="var(--down)"/>
+<text x="211.4" y="192.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">−9,579 억 원</text>
+</g>
+</svg>
+</figure>
