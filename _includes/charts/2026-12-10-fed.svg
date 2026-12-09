@@ -1,0 +1,22 @@
+<figure class="chart">
+<figcaption>미국 기준금리 (목표 범위의 가운데 값, %)</figcaption>
+<svg viewBox="0 0 400 250" width="100%" role="img" aria-label="회의 전 3.88, 이번 결정 4.12, 2027년 말 전망 4.60" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="14" y1="165.9" x2="386" y2="165.9" stroke="var(--muted)" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M44.0,165.9 L200.0,125.3 L356.0,48.1" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>
+<g><title>회의 전 3.88</title>
+<circle cx="44.0" cy="165.9" r="7" fill="var(--muted)" stroke="var(--paper)" stroke-width="2"/>
+<text x="44.0" y="149.9" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">3.88</text>
+<text x="44.0" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">회의 전</text>
+</g>
+<g><title>이번 결정 4.12</title>
+<circle cx="200.0" cy="125.3" r="7" fill="var(--up)" stroke="var(--paper)" stroke-width="2"/>
+<text x="200.0" y="109.3" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">4.12</text>
+<text x="200.0" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">이번 결정</text>
+</g>
+<g><title>2027년 말 전망 4.60</title>
+<circle cx="356.0" cy="48.1" r="7" fill="var(--up)" stroke="var(--paper)" stroke-width="2"/>
+<text x="356.0" y="32.1" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">4.60</text>
+<text x="356.0" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">2027년 말 전망</text>
+</g>
+</svg>
+</figure>
