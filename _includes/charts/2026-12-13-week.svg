@@ -1,0 +1,37 @@
+<figure class="chart">
+<figcaption>코스피의 한 주: 오르내리다 금요일 5% 급락</figcaption>
+<svg viewBox="0 0 400 250" width="100%" role="img" aria-label="4(금) 5,241.55, 7(월) 5,223.94, 8(화) 5,328.41, 9(수) 5,260.88, 10(목) 5,351.09, 11(금) 5,064.32" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="14" y1="93.1" x2="386" y2="93.1" stroke="var(--muted)" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M44.0,93.1 L106.4,100.3 L168.8,57.4 L231.2,85.2 L293.6,48.1 L356.0,165.9" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>
+<g><title>4(금) 5,241.55</title>
+<circle cx="44.0" cy="93.1" r="7" fill="var(--muted)" stroke="var(--paper)" stroke-width="2"/>
+<text x="44.0" y="77.1" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">5,241.55</text>
+<text x="44.0" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">4(금)</text>
+</g>
+<g><title>7(월) 5,223.94</title>
+<circle cx="106.4" cy="100.3" r="7" fill="var(--down)" stroke="var(--paper)" stroke-width="2"/>
+<text x="106.4" y="130.3" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">5,223.94</text>
+<text x="106.4" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">7(월)</text>
+</g>
+<g><title>8(화) 5,328.41</title>
+<circle cx="168.8" cy="57.4" r="7" fill="var(--up)" stroke="var(--paper)" stroke-width="2"/>
+<text x="168.8" y="41.4" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">5,328.41</text>
+<text x="168.8" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">8(화)</text>
+</g>
+<g><title>9(수) 5,260.88</title>
+<circle cx="231.2" cy="85.2" r="7" fill="var(--up)" stroke="var(--paper)" stroke-width="2"/>
+<text x="231.2" y="69.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">5,260.88</text>
+<text x="231.2" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">9(수)</text>
+</g>
+<g><title>10(목) 5,351.09</title>
+<circle cx="293.6" cy="48.1" r="7" fill="var(--up)" stroke="var(--paper)" stroke-width="2"/>
+<text x="293.6" y="32.1" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">5,351.09</text>
+<text x="293.6" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">10(목)</text>
+</g>
+<g><title>11(금) 5,064.32</title>
+<circle cx="356.0" cy="165.9" r="7" fill="var(--down)" stroke="var(--paper)" stroke-width="2"/>
+<text x="356.0" y="195.9" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">5,064.32</text>
+<text x="356.0" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">11(금)</text>
+</g>
+</svg>
+</figure>

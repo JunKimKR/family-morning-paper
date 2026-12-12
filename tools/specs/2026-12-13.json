@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-13",
+  "charts": [
+    {"name": "moves", "type": "bars", "title": "이번 주 얼마나 올랐나·내렸나 (지난주 금요일 대비, %)", "unit": "%",
+     "items": [
+       {"label": "미국 나스닥", "value": -2.48},
+       {"label": "미국 S&P 500", "value": -3.16},
+       {"label": "코스피", "value": -3.38},
+       {"label": "미국 다우", "value": -3.48},
+       {"label": "삼성전자", "value": -6.83},
+       {"label": "SK하이닉스", "value": -7.02}
+     ]},
+    {"name": "week", "type": "journey", "title": "코스피의 한 주: 오르내리다 금요일 5% 급락",
+     "points": [
+       {"label": "4(금)", "value": 5241.55},
+       {"label": "7(월)", "value": 5223.94},
+       {"label": "8(화)", "value": 5328.41},
+       {"label": "9(수)", "value": 5260.88},
+       {"label": "10(목)", "value": 5351.09},
+       {"label": "11(금)", "value": 5064.32}
+     ]},
+    {"name": "flows", "type": "bars", "title": "이번 주 외국인 순매수 (코스피, 날짜별, 억 원, 대략)", "unit": "억 원",
+     "items": [
+       {"label": "7일(월)", "value": -7757},
+       {"label": "8일(화)", "value": -10050},
+       {"label": "9일(수)", "value": -9200},
+       {"label": "10일(목)", "value": -4568},
+       {"label": "11일(금)", "value": -26900}
+     ]},
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20}
+  ]
+}
