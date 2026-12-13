@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-14",
+  "charts": [
+    {"name": "moves", "type": "bars", "title": "10월 28일(코스피 최고점) 이후 얼마나 내렸나 (11일 마감 기준, %)", "unit": "%",
+     "items": [
+       {"label": "미국 다우", "value": -6.63},
+       {"label": "미국 S&P 500", "value": -8.75},
+       {"label": "미국 나스닥", "value": -11.16},
+       {"label": "코스피", "value": -15.77},
+       {"label": "SK하이닉스", "value": -21.65},
+       {"label": "삼성전자", "value": -27.31}
+     ]},
+    {"name": "invest", "type": "bars", "title": "대미 전략투자 1호(텍사스 발전소) 송금 (억 달러)", "unit": "억 달러",
+     "items": [
+       {"label": "이미 보낸 돈", "value": 24},
+       {"label": "추가 요청", "value": 76},
+       {"label": "합치면", "value": 100},
+       {"label": "총사업비", "value": 223}
+     ]},
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20}
+  ]
+}

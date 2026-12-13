@@ -1,0 +1,30 @@
+<figure class="chart">
+<figcaption>대미 전략투자 1호(텍사스 발전소) 송금 (억 달러)</figcaption>
+<svg viewBox="0 0 400 174" width="100%" role="img" aria-label="이미 보낸 돈 +24 억 달러, 추가 요청 +76 억 달러, 합치면 +100 억 달러, 총사업비 +223 억 달러" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="246.0" y1="2" x2="246.0" y2="170" stroke="var(--muted)" stroke-width="1.5"/>
+<g><title>이미 보낸 돈 +24 억 달러</title>
+<rect x="0" y="6" width="400" height="40" fill="transparent"/>
+<text x="0" y="32.0" font-size="15" font-weight="600" fill="var(--ink)">이미 보낸 돈</text>
+<rect x="246.0" y="16.0" width="8.6" height="20" rx="4" fill="var(--up)"/>
+<text x="262.6" y="32.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+24 억 달러</text>
+</g>
+<g><title>추가 요청 +76 억 달러</title>
+<rect x="0" y="46" width="400" height="40" fill="transparent"/>
+<text x="0" y="72.0" font-size="15" font-weight="600" fill="var(--ink)">추가 요청</text>
+<rect x="246.0" y="56.0" width="27.3" height="20" rx="4" fill="var(--up)"/>
+<text x="281.3" y="72.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+76 억 달러</text>
+</g>
+<g><title>합치면 +100 억 달러</title>
+<rect x="0" y="86" width="400" height="40" fill="transparent"/>
+<text x="0" y="112.0" font-size="15" font-weight="600" fill="var(--ink)">합치면</text>
+<rect x="246.0" y="96.0" width="35.9" height="20" rx="4" fill="var(--up)"/>
+<text x="289.9" y="112.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+100 억 달러</text>
+</g>
+<g><title>총사업비 +223 억 달러</title>
+<rect x="0" y="126" width="400" height="40" fill="transparent"/>
+<text x="0" y="152.0" font-size="15" font-weight="600" fill="var(--ink)">총사업비</text>
+<rect x="246.0" y="136.0" width="80.0" height="20" rx="4" fill="var(--up)"/>
+<text x="334.0" y="152.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+223 억 달러</text>
+</g>
+</svg>
+</figure>
