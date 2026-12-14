@@ -1,0 +1,18 @@
+<figure class="chart">
+<figcaption>삼성전자 vs SK하이닉스, 외국인은? (억 원)</figcaption>
+<svg viewBox="0 0 400 94" width="100%" role="img" aria-label="SK하이닉스 +1,036 억 원, 삼성전자 −9,598 억 원" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="246.0" y1="2" x2="246.0" y2="90" stroke="var(--muted)" stroke-width="1.5"/>
+<g><title>SK하이닉스 +1,036 억 원</title>
+<rect x="0" y="6" width="400" height="40" fill="transparent"/>
+<text x="0" y="32.0" font-size="15" font-weight="600" fill="var(--ink)">SK하이닉스</text>
+<rect x="246.0" y="16.0" width="8.6" height="20" rx="4" fill="var(--up)"/>
+<text x="262.6" y="32.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+1,036 억 원</text>
+</g>
+<g><title>삼성전자 −9,598 억 원</title>
+<rect x="0" y="46" width="400" height="40" fill="transparent"/>
+<text x="0" y="72.0" font-size="15" font-weight="600" fill="var(--ink)">삼성전자</text>
+<rect x="166.0" y="56.0" width="80.0" height="20" rx="4" fill="var(--down)"/>
+<text x="158.0" y="72.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">−9,598 억 원</text>
+</g>
+</svg>
+</figure>

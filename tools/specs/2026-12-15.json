@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-15",
+  "charts": [
+    {"name": "moves", "type": "bars", "title": "어제 얼마나 올랐나·내렸나 (전날 대비, %)", "unit": "%",
+     "items": [
+       {"label": "코스닥", "value": 3.71},
+       {"label": "SK하이닉스", "value": 2.23},
+       {"label": "코스피", "value": 1.32},
+       {"label": "삼성전자", "value": -0.23},
+       {"label": "미국 다우", "value": -1.01},
+       {"label": "미국 S&P 500", "value": -1.15},
+       {"label": "미국 나스닥", "value": -1.18}
+     ]},
+    {"name": "flows", "type": "bars", "title": "삼성전자 vs SK하이닉스, 외국인은? (억 원)", "unit": "억 원",
+     "items": [
+       {"label": "SK하이닉스", "value": 1036},
+       {"label": "삼성전자", "value": -9598}
+     ]},
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20}
+  ]
+}
