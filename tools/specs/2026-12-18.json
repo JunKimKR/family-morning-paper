@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-18",
+  "charts": [
+    {"name": "moves", "type": "bars", "title": "어제 얼마나 올랐나·내렸나 (전날 대비, %)", "unit": "%",
+     "items": [
+       {"label": "미국 나스닥", "value": 4.14},
+       {"label": "SK하이닉스", "value": 4.08},
+       {"label": "미국 S&P 500", "value": 3.19},
+       {"label": "삼성전자", "value": 2.87},
+       {"label": "코스피", "value": 2.26},
+       {"label": "미국 다우", "value": 2.21}
+     ]},
+    {"name": "flows", "type": "bars", "title": "누가 사고 누가 팔았나 (코스피, 억 원)", "unit": "억 원",
+     "items": [
+       {"label": "기관", "value": 8375},
+       {"label": "외국인(약)", "value": -4825}
+     ]},
+    {"name": "rates", "type": "bars", "title": "주요 중앙은행 기준금리 (%)", "unit": "%",
+     "items": [
+       {"label": "미국(가운데 값)", "value": 4.125},
+       {"label": "영국", "value": 4.00},
+       {"label": "한국", "value": 3.25},
+       {"label": "유럽(예금금리)", "value": 2.75}
+     ]},
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20}
+  ]
+}

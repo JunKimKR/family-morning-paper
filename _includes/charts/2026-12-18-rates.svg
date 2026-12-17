@@ -1,0 +1,30 @@
+<figure class="chart">
+<figcaption>주요 중앙은행 기준금리 (%)</figcaption>
+<svg viewBox="0 0 400 174" width="100%" role="img" aria-label="미국(가운데 값) +4.12%, 영국 +4.00%, 한국 +3.25%, 유럽(예금금리) +2.75%" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="246.0" y1="2" x2="246.0" y2="170" stroke="var(--muted)" stroke-width="1.5"/>
+<g><title>미국(가운데 값) +4.12%</title>
+<rect x="0" y="6" width="400" height="40" fill="transparent"/>
+<text x="0" y="32.0" font-size="15" font-weight="600" fill="var(--ink)">미국(가운데 값)</text>
+<rect x="246.0" y="16.0" width="80.0" height="20" rx="4" fill="var(--up)"/>
+<text x="334.0" y="32.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+4.12%</text>
+</g>
+<g><title>영국 +4.00%</title>
+<rect x="0" y="46" width="400" height="40" fill="transparent"/>
+<text x="0" y="72.0" font-size="15" font-weight="600" fill="var(--ink)">영국</text>
+<rect x="246.0" y="56.0" width="77.6" height="20" rx="4" fill="var(--up)"/>
+<text x="331.6" y="72.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+4.00%</text>
+</g>
+<g><title>한국 +3.25%</title>
+<rect x="0" y="86" width="400" height="40" fill="transparent"/>
+<text x="0" y="112.0" font-size="15" font-weight="600" fill="var(--ink)">한국</text>
+<rect x="246.0" y="96.0" width="63.0" height="20" rx="4" fill="var(--up)"/>
+<text x="317.0" y="112.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+3.25%</text>
+</g>
+<g><title>유럽(예금금리) +2.75%</title>
+<rect x="0" y="126" width="400" height="40" fill="transparent"/>
+<text x="0" y="152.0" font-size="15" font-weight="600" fill="var(--ink)">유럽(예금금리)</text>
+<rect x="246.0" y="136.0" width="53.3" height="20" rx="4" fill="var(--up)"/>
+<text x="307.3" y="152.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+2.75%</text>
+</g>
+</svg>
+</figure>
