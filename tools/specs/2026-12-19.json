@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-19",
+  "charts": [
+    {"name": "moves", "type": "bars", "title": "금요일 얼마나 올랐나·내렸나 (전날 대비, %)", "unit": "%",
+     "items": [
+       {"label": "미국 나스닥(약)", "value": 1.78},
+       {"label": "미국 S&P 500(약)", "value": 1.46},
+       {"label": "미국 다우(약)", "value": 1.37},
+       {"label": "코스닥", "value": 0.47},
+       {"label": "SK하이닉스", "value": 0.08},
+       {"label": "코스피", "value": -0.06},
+       {"label": "삼성전자", "value": -0.50}
+     ]},
+    {"name": "week", "type": "journey", "title": "코스피의 한 주: 5,000선 지키고 반등",
+     "points": [
+       {"label": "11(금)", "value": 5064.32},
+       {"label": "14(월)", "value": 5131.24},
+       {"label": "15(화)", "value": 5010.04},
+       {"label": "16(수)", "value": 5039.69},
+       {"label": "17(목)", "value": 5153.66},
+       {"label": "18(금)", "value": 5150.48}
+     ]},
+    {"name": "weekly", "type": "bars", "title": "이번 주 성적표 (지난주 금요일 대비, %)", "unit": "%",
+     "items": [
+       {"label": "미국 나스닥(약)", "value": 5.4},
+       {"label": "SK하이닉스", "value": 5.15},
+       {"label": "미국 S&P 500(약)", "value": 3.33},
+       {"label": "코스피", "value": 1.70},
+       {"label": "미국 다우(약)", "value": 1.33},
+       {"label": "삼성전자", "value": 1.25}
+     ]},
+    {"name": "rates", "type": "bars", "title": "주요 중앙은행 기준금리 (%)", "unit": "%",
+     "items": [
+       {"label": "미국(가운데 값)", "value": 4.125},
+       {"label": "영국", "value": 4.00},
+       {"label": "한국", "value": 3.25},
+       {"label": "유럽(예금금리)", "value": 2.75},
+       {"label": "일본", "value": 1.50}
+     ]},
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20}
+  ]
+}
