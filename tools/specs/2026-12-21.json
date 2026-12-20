@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-21",
+  "charts": [
+    {"name": "moves", "type": "bars", "title": "10월 28일(코스피 최고점) 이후 얼마나 내렸나 (18일 마감 기준, %)", "unit": "%",
+     "items": [
+       {"label": "미국 다우", "value": -5.53},
+       {"label": "미국 S&P 500", "value": -5.72},
+       {"label": "미국 나스닥", "value": -6.26},
+       {"label": "코스피", "value": -14.34},
+       {"label": "SK하이닉스", "value": -17.62},
+       {"label": "삼성전자", "value": -26.40}
+     ]},
+    {"name": "fund", "type": "bars", "title": "올해 초과세수 56.2조 원, 어디로 가나 (조 원)", "unit": "조 원",
+     "items": [
+       {"label": "미래대응기금", "value": 39.4},
+       {"label": "지방교부세", "value": 10.8},
+       {"label": "나라빚 갚기", "value": 5.0}
+     ]},
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20}
+  ]
+}
