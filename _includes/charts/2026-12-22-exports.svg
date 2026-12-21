@@ -1,0 +1,30 @@
+<figure class="chart">
+<figcaption>12월 1~20일 수출 (억 달러)</figcaption>
+<svg viewBox="0 0 400 174" width="100%" role="img" aria-label="전체 수출 +788.60 억 달러, 반도체 +392.80 억 달러, 반도체 뺀 나머지 +395.80 억 달러, 무역수지 흑자 +287.60 억 달러" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="246.0" y1="2" x2="246.0" y2="170" stroke="var(--muted)" stroke-width="1.5"/>
+<g><title>전체 수출 +788.60 억 달러</title>
+<rect x="0" y="6" width="400" height="40" fill="transparent"/>
+<text x="0" y="32.0" font-size="15" font-weight="600" fill="var(--ink)">전체 수출</text>
+<rect x="246.0" y="16.0" width="80.0" height="20" rx="4" fill="var(--up)"/>
+<text x="334.0" y="32.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+788.60 억 달러</text>
+</g>
+<g><title>반도체 +392.80 억 달러</title>
+<rect x="0" y="46" width="400" height="40" fill="transparent"/>
+<text x="0" y="72.0" font-size="15" font-weight="600" fill="var(--ink)">반도체</text>
+<rect x="246.0" y="56.0" width="39.8" height="20" rx="4" fill="var(--up)"/>
+<text x="293.8" y="72.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+392.80 억 달러</text>
+</g>
+<g><title>반도체 뺀 나머지 +395.80 억 달러</title>
+<rect x="0" y="86" width="400" height="40" fill="transparent"/>
+<text x="0" y="112.0" font-size="15" font-weight="600" fill="var(--ink)">반도체 뺀 나머지</text>
+<rect x="246.0" y="96.0" width="40.2" height="20" rx="4" fill="var(--up)"/>
+<text x="294.2" y="112.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+395.80 억 달러</text>
+</g>
+<g><title>무역수지 흑자 +287.60 억 달러</title>
+<rect x="0" y="126" width="400" height="40" fill="transparent"/>
+<text x="0" y="152.0" font-size="15" font-weight="600" fill="var(--ink)">무역수지 흑자</text>
+<rect x="246.0" y="136.0" width="29.2" height="20" rx="4" fill="var(--up)"/>
+<text x="283.2" y="152.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+287.60 억 달러</text>
+</g>
+</svg>
+</figure>
