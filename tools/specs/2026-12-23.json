@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-23",
+  "charts": [
+    {"name": "moves", "type": "bars", "title": "어제 얼마나 올랐나·내렸나 (전날 대비, %)", "unit": "%",
+     "items": [
+       {"label": "미국 다우(약)", "value": -0.04},
+       {"label": "미국 S&P 500(약)", "value": -0.42},
+       {"label": "미국 나스닥(약)", "value": -1.0},
+       {"label": "코스닥", "value": -1.97},
+       {"label": "코스피", "value": -2.21},
+       {"label": "삼성전자", "value": -3.61},
+       {"label": "엔비디아(약)", "value": -4.8},
+       {"label": "SK하이닉스", "value": -5.21}
+     ]},
+    {"name": "conf", "type": "bars", "title": "미국 소비자신뢰지수 (높을수록 경기를 좋게 봄)", "unit": "",
+     "items": [
+       {"label": "11월", "value": 102.4},
+       {"label": "12월", "value": 92.2}
+     ]},
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20}
+  ]
+}
