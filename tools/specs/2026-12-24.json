@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-24",
+  "charts": [
+    {"name": "moves", "type": "bars", "title": "어제 얼마나 올랐나·내렸나 (전날 대비, %)", "unit": "%",
+     "items": [
+       {"label": "삼성전자", "value": 1.06},
+       {"label": "코스피", "value": 0.97},
+       {"label": "SK하이닉스", "value": -0.42},
+       {"label": "코스닥", "value": -0.50}
+     ]},
+    {"name": "pce", "type": "bars", "title": "미국 근원 PCE 물가 (1년 전보다, %)", "unit": "%",
+     "items": [
+       {"label": "10월", "value": 3.3},
+       {"label": "11월", "value": 3.4}
+     ]},
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20}
+  ]
+}
