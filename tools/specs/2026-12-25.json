@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-25",
+  "charts": [
+    {"name": "moves", "type": "bars", "title": "24일 하루 얼마나 올랐나 (전날 대비, %)", "unit": "%",
+     "items": [
+       {"label": "삼성전자", "value": 1.60},
+       {"label": "미국 다우", "value": 0.86},
+       {"label": "미국 S&P 500", "value": 0.71},
+       {"label": "미국 나스닥", "value": 0.63},
+       {"label": "코스피", "value": 0.44},
+       {"label": "SK하이닉스", "value": 0.08}
+     ]},
+    {"name": "week", "type": "bars", "title": "이번 주 성적표 (지난주 금요일 → 24일, %)", "unit": "%",
+     "items": [
+       {"label": "미국 다우", "value": 1.95},
+       {"label": "코스피", "value": 1.86},
+       {"label": "미국 S&P 500", "value": 1.78},
+       {"label": "미국 나스닥", "value": 1.20}
+     ]},
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20}
+  ]
+}
