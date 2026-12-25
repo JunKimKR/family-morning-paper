@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-26",
+  "charts": [
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20},
+    {"name": "usdkrw", "type": "history", "title": "원·달러 환율 최근 흐름 (마감 기준)", "column": "usdkrw", "days": 20}
+  ]
+}

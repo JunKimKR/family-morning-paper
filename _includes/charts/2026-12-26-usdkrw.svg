@@ -1,0 +1,35 @@
+<figure class="chart">
+<figcaption>원·달러 환율 최근 흐름 (마감 기준)</figcaption>
+<svg viewBox="0 0 400 220" width="100%" role="img" aria-label="11/27부터 12/24까지 20일, 마지막 값 1,335.40" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="8" y1="180.0" x2="336" y2="180.0" stroke="var(--line)" stroke-width="1"/>
+<text x="344" y="185.0" font-size="13" fill="var(--muted)">1,310</text>
+<line x1="8" y1="100.0" x2="336" y2="100.0" stroke="var(--line)" stroke-width="1"/>
+<text x="344" y="105.0" font-size="13" fill="var(--muted)">1,332</text>
+<line x1="8" y1="20.0" x2="336" y2="20.0" stroke="var(--line)" stroke-width="1"/>
+<text x="344" y="25.0" font-size="13" fill="var(--muted)">1,354</text>
+<path d="M8.0,79.3 L25.3,126.8 L42.5,122.1 L59.8,121.7 L77.1,139.5 L94.3,134.4 L111.6,164.5 L128.8,143.5 L146.1,144.6 L163.4,139.9 L180.6,116.3 L197.9,135.9 L215.2,55.8 L232.4,35.5 L249.7,54.3 L266.9,78.6 L284.2,99.3 L301.5,74.3 L318.7,75.7 L336.0,88.4" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"/>
+<g><title>11/27 1,337.90</title><circle cx="8.0" cy="79.3" r="10" fill="transparent"/></g>
+<g><title>11/30 1,324.80</title><circle cx="25.3" cy="126.8" r="10" fill="transparent"/></g>
+<g><title>12/01 1,326.10</title><circle cx="42.5" cy="122.1" r="10" fill="transparent"/></g>
+<g><title>12/02 1,326.20</title><circle cx="59.8" cy="121.7" r="10" fill="transparent"/></g>
+<g><title>12/03 1,321.30</title><circle cx="77.1" cy="139.5" r="10" fill="transparent"/></g>
+<g><title>12/04 1,322.70</title><circle cx="94.3" cy="134.4" r="10" fill="transparent"/></g>
+<g><title>12/07 1,314.40</title><circle cx="111.6" cy="164.5" r="10" fill="transparent"/></g>
+<g><title>12/08 1,320.20</title><circle cx="128.8" cy="143.5" r="10" fill="transparent"/></g>
+<g><title>12/09 1,319.90</title><circle cx="146.1" cy="144.6" r="10" fill="transparent"/></g>
+<g><title>12/10 1,321.20</title><circle cx="163.4" cy="139.9" r="10" fill="transparent"/></g>
+<g><title>12/11 1,327.70</title><circle cx="180.6" cy="116.3" r="10" fill="transparent"/></g>
+<g><title>12/14 1,322.30</title><circle cx="197.9" cy="135.9" r="10" fill="transparent"/></g>
+<g><title>12/15 1,344.40</title><circle cx="215.2" cy="55.8" r="10" fill="transparent"/></g>
+<g><title>12/16 1,350.00</title><circle cx="232.4" cy="35.5" r="10" fill="transparent"/></g>
+<g><title>12/17 1,344.80</title><circle cx="249.7" cy="54.3" r="10" fill="transparent"/></g>
+<g><title>12/18 1,338.10</title><circle cx="266.9" cy="78.6" r="10" fill="transparent"/></g>
+<g><title>12/21 1,332.40</title><circle cx="284.2" cy="99.3" r="10" fill="transparent"/></g>
+<g><title>12/22 1,339.30</title><circle cx="301.5" cy="74.3" r="10" fill="transparent"/></g>
+<g><title>12/23 1,338.90</title><circle cx="318.7" cy="75.7" r="10" fill="transparent"/></g>
+<g><title>12/24 1,335.40</title><circle cx="336.0" cy="88.4" r="10" fill="transparent"/></g>
+<circle cx="336.0" cy="88.4" r="5" fill="var(--accent)"/>
+<text x="8" y="210" font-size="13" fill="var(--muted)">11/27</text>
+<text x="336" y="210" font-size="13" text-anchor="end" fill="var(--muted)">12/24</text>
+</svg>
+</figure>
