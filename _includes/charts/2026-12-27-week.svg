@@ -1,0 +1,32 @@
+<figure class="chart">
+<figcaption>코스피의 한 주: 크게 오르고, 크게 내리고, 되찾고</figcaption>
+<svg viewBox="0 0 400 250" width="100%" role="img" aria-label="18(금) 5,150.48, 21(월) 5,290.34, 22(화) 5,173.41, 23(수) 5,223.44, 24(목) 5,246.43" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="14" y1="165.9" x2="386" y2="165.9" stroke="var(--muted)" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M44.0,165.9 L122.0,48.1 L200.0,146.6 L278.0,104.4 L356.0,85.1" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>
+<g><title>18(금) 5,150.48</title>
+<circle cx="44.0" cy="165.9" r="7" fill="var(--muted)" stroke="var(--paper)" stroke-width="2"/>
+<text x="44.0" y="149.9" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">5,150.48</text>
+<text x="44.0" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">18(금)</text>
+</g>
+<g><title>21(월) 5,290.34</title>
+<circle cx="122.0" cy="48.1" r="7" fill="var(--up)" stroke="var(--paper)" stroke-width="2"/>
+<text x="122.0" y="32.1" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">5,290.34</text>
+<text x="122.0" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">21(월)</text>
+</g>
+<g><title>22(화) 5,173.41</title>
+<circle cx="200.0" cy="146.6" r="7" fill="var(--up)" stroke="var(--paper)" stroke-width="2"/>
+<text x="200.0" y="130.6" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">5,173.41</text>
+<text x="200.0" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">22(화)</text>
+</g>
+<g><title>23(수) 5,223.44</title>
+<circle cx="278.0" cy="104.4" r="7" fill="var(--up)" stroke="var(--paper)" stroke-width="2"/>
+<text x="278.0" y="88.4" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">5,223.44</text>
+<text x="278.0" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">23(수)</text>
+</g>
+<g><title>24(목) 5,246.43</title>
+<circle cx="356.0" cy="85.1" r="7" fill="var(--up)" stroke="var(--paper)" stroke-width="2"/>
+<text x="356.0" y="69.1" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">5,246.43</text>
+<text x="356.0" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">24(목)</text>
+</g>
+</svg>
+</figure>

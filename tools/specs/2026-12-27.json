@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-27",
+  "charts": [
+    {"name": "moves", "type": "bars", "title": "이번 주 얼마나 올랐나·내렸나 (지난주 금요일 대비, %)", "unit": "%",
+     "items": [
+       {"label": "삼성전자", "value": 3.14},
+       {"label": "미국 다우", "value": 1.95},
+       {"label": "코스피", "value": 1.86},
+       {"label": "미국 S&P 500", "value": 1.78},
+       {"label": "미국 나스닥", "value": 1.20},
+       {"label": "SK하이닉스", "value": -3.84}
+     ]},
+    {"name": "week", "type": "journey", "title": "코스피의 한 주: 크게 오르고, 크게 내리고, 되찾고",
+     "points": [
+       {"label": "18(금)", "value": 5150.48},
+       {"label": "21(월)", "value": 5290.34},
+       {"label": "22(화)", "value": 5173.41},
+       {"label": "23(수)", "value": 5223.44},
+       {"label": "24(목)", "value": 5246.43}
+     ]},
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20}
+  ]
+}
