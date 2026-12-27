@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-28",
+  "charts": [
+    {"name": "moves", "type": "bars", "title": "최고점 이후 얼마나 내렸나 (24일 마감 기준, %)", "unit": "%",
+     "items": [
+       {"label": "미국 S&P 500 (10월 6일 최고)", "value": -4.96},
+       {"label": "코스피 (10월 28일 최고)", "value": -12.74},
+       {"label": "SK하이닉스 (10월 28일)", "value": -20.78},
+       {"label": "삼성전자 (10월 28일)", "value": -24.09}
+     ]},
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20}
+  ]
+}

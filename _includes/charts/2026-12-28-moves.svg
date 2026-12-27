@@ -1,0 +1,30 @@
+<figure class="chart">
+<figcaption>최고점 이후 얼마나 내렸나 (24일 마감 기준, %)</figcaption>
+<svg viewBox="0 0 400 174" width="100%" role="img" aria-label="미국 S&amp;P 500 (10월 6일 최고) -4.96%, 코스피 (10월 28일 최고) -12.74%, SK하이닉스 (10월 28일) -20.78%, 삼성전자 (10월 28일) -24.09%" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="246.0" y1="2" x2="246.0" y2="170" stroke="var(--muted)" stroke-width="1.5"/>
+<g><title>미국 S&amp;P 500 (10월 6일 최고) -4.96%</title>
+<rect x="0" y="6" width="400" height="40" fill="transparent"/>
+<text x="0" y="32.0" font-size="15" font-weight="600" fill="var(--ink)">미국 S&amp;P 500 (10월 6일 최고)</text>
+<rect x="229.5" y="16.0" width="16.5" height="20" rx="4" fill="var(--down)"/>
+<text x="221.5" y="32.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-4.96%</text>
+</g>
+<g><title>코스피 (10월 28일 최고) -12.74%</title>
+<rect x="0" y="46" width="400" height="40" fill="transparent"/>
+<text x="0" y="72.0" font-size="15" font-weight="600" fill="var(--ink)">코스피 (10월 28일 최고)</text>
+<rect x="203.7" y="56.0" width="42.3" height="20" rx="4" fill="var(--down)"/>
+<text x="195.7" y="72.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-12.74%</text>
+</g>
+<g><title>SK하이닉스 (10월 28일) -20.78%</title>
+<rect x="0" y="86" width="400" height="40" fill="transparent"/>
+<text x="0" y="112.0" font-size="15" font-weight="600" fill="var(--ink)">SK하이닉스 (10월 28일)</text>
+<rect x="177.0" y="96.0" width="69.0" height="20" rx="4" fill="var(--down)"/>
+<text x="169.0" y="112.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-20.78%</text>
+</g>
+<g><title>삼성전자 (10월 28일) -24.09%</title>
+<rect x="0" y="126" width="400" height="40" fill="transparent"/>
+<text x="0" y="152.0" font-size="15" font-weight="600" fill="var(--ink)">삼성전자 (10월 28일)</text>
+<rect x="166.0" y="136.0" width="80.0" height="20" rx="4" fill="var(--down)"/>
+<text x="158.0" y="152.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-24.09%</text>
+</g>
+</svg>
+</figure>
