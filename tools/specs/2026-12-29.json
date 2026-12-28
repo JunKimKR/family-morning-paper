@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-29",
+  "charts": [
+    {"name": "moves", "type": "bars", "title": "어제 얼마나 올랐나·내렸나 (전 거래일 대비, %)", "unit": "%",
+     "items": [
+       {"label": "코스닥", "value": 0.06},
+       {"label": "미국 다우(약)", "value": -0.3},
+       {"label": "미국 S&P 500(약)", "value": -0.5},
+       {"label": "미국 나스닥(약)", "value": -0.8},
+       {"label": "코스피", "value": -2.05},
+       {"label": "삼성전자", "value": -2.72},
+       {"label": "SK하이닉스", "value": -3.74}
+     ]},
+    {"name": "flows", "type": "bars", "title": "어제 코스피, 누가 사고 누가 팔았나 (억 원, 대략)", "unit": "억 원",
+     "items": [
+       {"label": "기관", "value": 17003},
+       {"label": "외국인", "value": 5503},
+       {"label": "개인", "value": -21699}
+     ]},
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20}
+  ]
+}

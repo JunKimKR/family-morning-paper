@@ -1,0 +1,48 @@
+<figure class="chart">
+<figcaption>어제 얼마나 올랐나·내렸나 (전 거래일 대비, %)</figcaption>
+<svg viewBox="0 0 400 294" width="100%" role="img" aria-label="코스닥 +0.06%, 미국 다우(약) -0.30%, 미국 S&amp;P 500(약) -0.50%, 미국 나스닥(약) -0.80%, 코스피 -2.05%, 삼성전자 -2.72%, SK하이닉스 -3.74%" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="246.0" y1="2" x2="246.0" y2="290" stroke="var(--muted)" stroke-width="1.5"/>
+<g><title>코스닥 +0.06%</title>
+<rect x="0" y="6" width="400" height="40" fill="transparent"/>
+<text x="0" y="32.0" font-size="15" font-weight="600" fill="var(--ink)">코스닥</text>
+<rect x="246.0" y="16.0" width="3.0" height="20" rx="4" fill="var(--up)"/>
+<text x="257.0" y="32.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+0.06%</text>
+</g>
+<g><title>미국 다우(약) -0.30%</title>
+<rect x="0" y="46" width="400" height="40" fill="transparent"/>
+<text x="0" y="72.0" font-size="15" font-weight="600" fill="var(--ink)">미국 다우(약)</text>
+<rect x="239.6" y="56.0" width="6.4" height="20" rx="4" fill="var(--down)"/>
+<text x="231.6" y="72.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-0.30%</text>
+</g>
+<g><title>미국 S&amp;P 500(약) -0.50%</title>
+<rect x="0" y="86" width="400" height="40" fill="transparent"/>
+<text x="0" y="112.0" font-size="15" font-weight="600" fill="var(--ink)">미국 S&amp;P 500(약)</text>
+<rect x="235.3" y="96.0" width="10.7" height="20" rx="4" fill="var(--down)"/>
+<text x="227.3" y="112.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-0.50%</text>
+</g>
+<g><title>미국 나스닥(약) -0.80%</title>
+<rect x="0" y="126" width="400" height="40" fill="transparent"/>
+<text x="0" y="152.0" font-size="15" font-weight="600" fill="var(--ink)">미국 나스닥(약)</text>
+<rect x="228.9" y="136.0" width="17.1" height="20" rx="4" fill="var(--down)"/>
+<text x="220.9" y="152.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-0.80%</text>
+</g>
+<g><title>코스피 -2.05%</title>
+<rect x="0" y="166" width="400" height="40" fill="transparent"/>
+<text x="0" y="192.0" font-size="15" font-weight="600" fill="var(--ink)">코스피</text>
+<rect x="202.1" y="176.0" width="43.9" height="20" rx="4" fill="var(--down)"/>
+<text x="194.1" y="192.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-2.05%</text>
+</g>
+<g><title>삼성전자 -2.72%</title>
+<rect x="0" y="206" width="400" height="40" fill="transparent"/>
+<text x="0" y="232.0" font-size="15" font-weight="600" fill="var(--ink)">삼성전자</text>
+<rect x="187.8" y="216.0" width="58.2" height="20" rx="4" fill="var(--down)"/>
+<text x="179.8" y="232.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-2.72%</text>
+</g>
+<g><title>SK하이닉스 -3.74%</title>
+<rect x="0" y="246" width="400" height="40" fill="transparent"/>
+<text x="0" y="272.0" font-size="15" font-weight="600" fill="var(--ink)">SK하이닉스</text>
+<rect x="166.0" y="256.0" width="80.0" height="20" rx="4" fill="var(--down)"/>
+<text x="158.0" y="272.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-3.74%</text>
+</g>
+</svg>
+</figure>
