@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-30",
+  "charts": [
+    {"name": "moves", "type": "bars", "title": "어제 얼마나 올랐나·내렸나 (전 거래일 대비, %)", "unit": "%",
+     "items": [
+       {"label": "코스닥", "value": 3.27},
+       {"label": "SK하이닉스", "value": 2.03},
+       {"label": "코스피", "value": 1.93},
+       {"label": "삼성전자", "value": 1.34},
+       {"label": "미국 다우", "value": -0.05},
+       {"label": "미국 S&P 500", "value": -0.34},
+       {"label": "미국 나스닥", "value": -0.61}
+     ]},
+    {"name": "laws", "type": "bars", "title": "올해 효력 끝나는 일몰 법안 8건, 어떻게 됐나 (건)", "unit": "건",
+     "items": [
+       {"label": "29일 통과", "value": 3},
+       {"label": "필리버스터 중·남음", "value": 5}
+     ]},
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20}
+  ]
+}
