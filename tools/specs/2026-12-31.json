@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-31",
+  "charts": [
+    {"name": "year", "type": "journey", "title": "코스피의 2026년: 9,000 넘었다가 5,000대로 (종가)",
+     "points": [
+       {"label": "2025년 말", "value": 4214.17},
+       {"label": "6/22 최고", "value": 9114.55},
+       {"label": "10/28", "value": 6012.44},
+       {"label": "12/30 폐장", "value": 5177.80}
+     ]},
+    {"name": "g20", "type": "bars", "title": "2026년 한 해 성적표 (전년 말 대비, %)", "unit": "%",
+     "items": [
+       {"label": "코스피 (G20 1위)", "value": 22.9},
+       {"label": "일본", "value": 20.7},
+       {"label": "이탈리아", "value": 14.8},
+       {"label": "코스닥", "value": -15.8}
+     ]},
+    {"name": "kospi", "type": "history", "title": "코스피 최근 흐름 (마감 기준)", "column": "kospi", "days": 20}
+  ]
+}

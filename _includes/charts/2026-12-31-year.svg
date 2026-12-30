@@ -1,0 +1,27 @@
+<figure class="chart">
+<figcaption>코스피의 2026년: 9,000 넘었다가 5,000대로 (종가)</figcaption>
+<svg viewBox="0 0 400 250" width="100%" role="img" aria-label="2025년 말 4,214.17, 6/22 최고 9,114.55, 10/28 6,012.44, 12/30 폐장 5,177.80" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="14" y1="165.9" x2="386" y2="165.9" stroke="var(--muted)" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M44.0,165.9 L148.0,48.1 L252.0,122.7 L356.0,142.7" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>
+<g><title>2025년 말 4,214.17</title>
+<circle cx="44.0" cy="165.9" r="7" fill="var(--muted)" stroke="var(--paper)" stroke-width="2"/>
+<text x="44.0" y="149.9" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">4,214.17</text>
+<text x="44.0" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">2025년 말</text>
+</g>
+<g><title>6/22 최고 9,114.55</title>
+<circle cx="148.0" cy="48.1" r="7" fill="var(--up)" stroke="var(--paper)" stroke-width="2"/>
+<text x="148.0" y="32.1" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">9,114.55</text>
+<text x="148.0" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">6/22 최고</text>
+</g>
+<g><title>10/28 6,012.44</title>
+<circle cx="252.0" cy="122.7" r="7" fill="var(--up)" stroke="var(--paper)" stroke-width="2"/>
+<text x="252.0" y="106.7" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">6,012.44</text>
+<text x="252.0" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">10/28</text>
+</g>
+<g><title>12/30 폐장 5,177.80</title>
+<circle cx="356.0" cy="142.7" r="7" fill="var(--up)" stroke="var(--paper)" stroke-width="2"/>
+<text x="356.0" y="126.7" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">5,177.80</text>
+<text x="356.0" y="238" font-size="13" text-anchor="middle" fill="var(--muted)">12/30 폐장</text>
+</g>
+</svg>
+</figure>
